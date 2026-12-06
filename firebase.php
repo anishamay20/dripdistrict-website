@@ -1,6 +1,6 @@
 <?php
 // PASTE YOUR FIREBASE URL HERE
-define('FIREBASE_URL', define('FIREBASE_URL', 'https://dripdistrict-c49d1-default-rtdb.firebaseio.com/');
+ define('FIREBASE_URL', 'https://dripdistrict-c49d1-default-rtdb.firebaseio.com/');
 
 function fb_get($path) {
     $url = FIREBASE_URL . $path . '.json';
